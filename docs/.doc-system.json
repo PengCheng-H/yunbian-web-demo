@@ -1,0 +1,28 @@
+{
+  "skill": "eng-doc-system",
+  "project": "订货台",
+  "version": "1.14.4",
+  "mode": "full",
+  "ui": true,
+  "generated_at": "2026-12-07T06:25:15Z",
+  "history": [
+    {
+      "version": "1.14.1",
+      "mode": "full",
+      "ui": true,
+      "generated_at": "2026-12-07T06:25:15Z",
+      "created": 69,
+      "kept": 0,
+      "note": "首次生成"
+    },
+    {
+      "version": "1.14.3",
+      "mode": "full",
+      "ui": true,
+      "generated_at": "2026-12-07T08:02:41Z",
+      "created": 3,
+      "kept": 66,
+      "note": "增量补齐（未覆盖已存在文件）；随后按 docs/assets/README.md 的规则删掉不适用的 miniprogram/ android/ ios/ 三个载体目录"
+    }
+  ]
+}

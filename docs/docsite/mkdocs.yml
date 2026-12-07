@@ -1,0 +1,47 @@
+# MkDocs 配置骨架：放在 <项目根>/mkdocs.yml
+# 真源是 docs/ 下的 Markdown；本文件只负责导航与站点外壳，不承载正文。
+site_name: "订货台 文档"
+site_description: "订货台 工程文档体系"
+site_author: "订货台 团队"
+docs_dir: docs
+site_dir: site
+theme:
+  name: material
+  language: zh
+  features:
+    - navigation.tracking
+    - navigation.top
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+plugins:
+  - search
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - tables
+  - fenced_code
+  - pymdownx.details
+  - pymdownx.superfences
+nav:
+  - 首页: README.md
+  - 当前状态: context.md
+  - 工序地图: WORKFLOW.md
+  - 产品需求: prd/README.md
+  - 技术设计: design/README.md
+  - 架构与 ADR: architecture/README.md
+  - 测试: testing/README.md
+  - 版本中心: versions/README.md
+  - 变更日志: changelog.md
